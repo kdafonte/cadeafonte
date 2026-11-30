@@ -76,6 +76,8 @@ política só com aprovação humana.
 | CF-0056 | RESERVA | Carrossel | Troca de presente: sem defeito na loja física é cortesia; promessa vincula; 30/90 dias (art. 26); 30 dias para sanar (art. 18 § 1º); 7 dias fora da loja (art. 49; Decreto 7.962, art. 5º) | CDC (Câmara, lido 12/11); Decreto 7.962/2013 (lido 21/11); Procon-SP em Agência Brasil (26/12/2022) |
 | CF-0069 | 30/11 12h | Reel | Trabalhou no feriado? 25/12 e 1º/1 são feriados nacionais; regra é não trabalhar sem perder o dia (art. 8º); atividade que não pode parar: pagamento em dobro, salvo outro dia de folga (art. 9º) (sem números além das datas) | Lei 605/1949, arts. 8º e 9º (Planalto); Lei 662/1949, art. 1º, redação da Lei 10.607/2002 (compilação da Câmara no Senado) |
 | CF-0070 | 30/11 19h | Carrossel | Férias na CLT: faltas 0-5 → 30 dias, 6-14 → 24, 15-23 → 18, 24-32 → 12; até 3 partes com concordância (14 + 5 dias mínimos); não começa nos 2 dias antes de feriado/DSR; vender 1/3 (pedido até 15 dias antes do fim do período aquisitivo); pagamento até 2 dias antes; fora dos 12 meses = dobro | CLT arts. 130, 134, 137, 143, 145 (DL 1.535/1977, publicação original, Câmara); art. 134 §§ 1º e 3º (Lei 13.467/2017, publicação original, Câmara) |
+| CF-0071 | 01/12 12h | Reel | Golpe do falso empréstimo: falsa proposta de contratação, renovação ou portabilidade; promessa de parcelas/juros menores e devolução da diferença; pedido de taxa antecipada ou transferência para conta de terceiro (sem números) | MJSP e Febraban, Glossário de Tipologias de Fraudes e Golpes Digitais (out/2025), item 18 |
+| CF-0072 | 01/12 19h | Carrossel | Multa por atraso tem teto de 2% da prestação (§ 1º, redação da Lei 9.298/1996; exemplo R$ 300 → R$ 6); multa ≠ juros de mora; liquidação antecipada com redução proporcional dos juros (§ 2º); 5 informações obrigatórias (I a V) | Lei 8.078/1990, art. 52, texto compilado do Planalto; Lei 9.298/1996 (Planalto) |
 
 ## Fila (carrossel 19h · Reel 12h)
 
@@ -206,6 +208,10 @@ Banco reserva: direitos do art. 7º da Constituição (atenção: inciso XIII co
 - 29/11 (CF-0069): Lei 605/1949 lida no Planalto (texto em vigor dos arts. 8º e 9º; versões das MPs 905/2019 e 955/2020 riscadas com "Vigência encerrada"), em trechos curtos + paráfrase. Súmula 146 do TST NÃO confirmada (página do TRT3 não abriu; site do TST não apareceu na busca): o Reel não fala em "dobra além do repouso". Feriados: Lei 662/1949, art. 1º, compilação da Câmara (legis.senado.leg.br/norma/542212/publicacao/34620063), 7 datas, redação da Lei 10.607/2002; 12/10 e 20/11 não citados (leis próprias não lidas).
 - 29/11 (CF-0070): Decreto-Lei 1.535/1977 na publicação original da Câmara (arts. 129-145 da CLT); Lei 13.467/2017 na publicação original da Câmara (art. 134, §§ 1º e 3º; § 2º revogado). Texto consolidado atual da CLT não aberto; alterações posteriores a esses artigos não conferidas. Terço constitucional (CF, art. 7º, XVII) não lido e não citado. Faixa de 33+ faltas não citada (a página não traz). Conta nossa: 1/3 de 30 = 10 dias.
 
+- 30/11 (pauta #2, pagar só o mínimo do cartão): segue fora. Nota de Estatísticas Monetárias e de Crédito do BC de nov/2026 (dados de outubro) não apareceu na busca no bcb.gov.br (só a de 2025 e as de jan, mai, jun e set/2026); 446% a.a. só em matérias (Estadão e reproduções). Volta à fila quando a nota abrir.
+- 30/11 (CF-0071): glossário MJSP/Febraban (out/2025), item 18 "Falso Empréstimo" (variação Falsa Portabilidade), lido em trechos curtos literais + paráfrase. Não há item de "QR Code" nem de "comprovante falso" no glossário. A tela "Nossa dica" é orientação nossa, identificada como tal. Reel sem números.
+- 30/11 (CF-0072): CDC, art. 52 inteiro lido literalmente no compilado do Planalto (caput, I a V, §§ 1º e 2º; § 3º vetado; sem nota de alteração pela Lei 14.181/2021); texto atualizado da Câmara abriu, mas o trecho literal não chegou ao art. 52. Lei 9.298/1996 lida no Planalto (só a nova redação; percentual anterior NÃO confirmado e não citado). O art. 52 não fixa teto para juros de mora; o carrossel diz isso. Conta nossa: 2% × R$ 300 = R$ 6.
+
 Depois de 29/10, criar novas pautas no mesmo mix: 50% dinheiro e Brasil em números, 20% golpes e
 proteção, 20% fatos que parecem mentira, 10% checagem de virais. Nunca repetir pauta já publicada.
 
@@ -227,3 +233,11 @@ proteção, 20% fatos que parecem mentira, 10% checagem de virais. Nunca repetir
 | 29/11 19h ✔ CF-0068 | Carrossel | Abono salarial: quem tem direito (#10) | Lei 7.998/1990, art. 9º; MTE |
 | 30/11 12h ✔ CF-0069 | Reel | Trabalhou no feriado? Pagamento em dobro (#11) | Lei 605/1949, art. 9º; TST Súmula 146 |
 | 30/11 19h ✘ (trocada por CF-0070) | Carrossel | Pagar só o mínimo do cartão: a conta (#2) | Banco Central, taxas médias; Res. CMN do rotativo |
+
+## Fila 01/12 em diante — pautas criadas na execução diária
+
+| Data | Formato | Pauta | Onde apurar |
+| --- | --- | --- | --- |
+| 01/12 12h ✔ CF-0071 | Reel | Golpe do falso empréstimo | Glossário MJSP/Febraban, item 18 |
+| 01/12 19h ✔ CF-0072 | Carrossel | Multa por atraso: teto de 2% (CDC art. 52) | CDC, art. 52; Lei 9.298/1996 |
+| pendente | Carrossel | Pagar só o mínimo do cartão: a conta (#2) | Banco Central, Estatísticas Monetárias e de Crédito (nota com dados de out/2026) |

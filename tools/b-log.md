@@ -54,6 +54,8 @@
 - 29/11 (19h05, sem post no feed): motivo da verde em dezembro: chuvas elevaram reservatórios e a geração hidrelétrica, menos necessidade de termelétricas, que produzem energia mais cara (Aneel, 27/11/2026, via Agência Brasil)
 - 30/11 (9h): distribuidoras aplicam no mínimo 0,50% da receita operacional líquida em P&D do setor elétrico e 0,50% em eficiência energética no uso final, todo ano (Lei 9.991/2000, art. 1º, redação da Lei 15.103/2025; Planalto)
 - 30/11 (19h05, sem post no feed): Proinfa criado pela Lei 10.438/2002 (art. 3º) para aumentar a participação de eólica, pequenas centrais hidrelétricas e biomassa (Câmara, publicação original)
+- 01/12 (9h): horário de ponta = período diário de 3 h consecutivas, exceto sábados, domingos e feriados nacionais; postos definidos por distribuidora na revisão tarifária periódica (4 ou 5 anos), conforme REN 1.000/2021 (Aneel, "Postos Tarifários", mod. 11/03/2022)
+- 01/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (previsibilidade do custo de energia e planejamento de investimento, preço e expansão)
 
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
@@ -94,3 +96,4 @@
 - 28/11: qualquer consumidor de baixa tensão pode aderir à Tarifa Branca (Aneel, "Modalidades tarifárias", mod. 11/03/2022: não disponível para o subgrupo B4 nem para a subclasse Baixa Renda do B1)
 - 29/11: solar ligada à rede mantém a casa com luz quando a rede cai (norma DIS-NOR-031 da Neoenergia, REV. 00, 10/07/2020, itens 7.16.2 e 7.29.1: desconexão automática na falta da rede, anti-ilhamento, segurança das equipes; NBR 16149/16150 e IEC 62116; backup exige baterias, sem números)
 - 30/11: a cobrança do fio B na GD incide sobre toda a geração (Lei 14.300/2022, art. 27, caput: percentuais sobre "toda a energia elétrica ativa compensada"; Senado)
+- 01/12: na Tarifa Branca o horário caro vale todos os dias (Aneel, "Tarifa Branca", mod. 12/11/2026: fins de semana e feriados nacionais sempre tarifa fora de ponta)
