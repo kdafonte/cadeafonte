@@ -78,6 +78,8 @@ política só com aprovação humana.
 | CF-0070 | 30/11 19h | Carrossel | Férias na CLT: faltas 0-5 → 30 dias, 6-14 → 24, 15-23 → 18, 24-32 → 12; até 3 partes com concordância (14 + 5 dias mínimos); não começa nos 2 dias antes de feriado/DSR; vender 1/3 (pedido até 15 dias antes do fim do período aquisitivo); pagamento até 2 dias antes; fora dos 12 meses = dobro | CLT arts. 130, 134, 137, 143, 145 (DL 1.535/1977, publicação original, Câmara); art. 134 §§ 1º e 3º (Lei 13.467/2017, publicação original, Câmara) |
 | CF-0071 | 01/12 12h | Reel | Golpe do falso empréstimo: falsa proposta de contratação, renovação ou portabilidade; promessa de parcelas/juros menores e devolução da diferença; pedido de taxa antecipada ou transferência para conta de terceiro (sem números) | MJSP e Febraban, Glossário de Tipologias de Fraudes e Golpes Digitais (out/2025), item 18 |
 | CF-0072 | 01/12 19h | Carrossel | Multa por atraso tem teto de 2% da prestação (§ 1º, redação da Lei 9.298/1996; exemplo R$ 300 → R$ 6); multa ≠ juros de mora; liquidação antecipada com redução proporcional dos juros (§ 2º); 5 informações obrigatórias (I a V) | Lei 8.078/1990, art. 52, texto compilado do Planalto; Lei 9.298/1996 (Planalto) |
+| CF-0073 | 02/12 12h | Reel | Para cada 100 crianças, 55 idosos (índice de envelhecimento 55,2 em 2022; 30,7 em 2010; 10,5 em 1980; 65+ = 10,9% x 7,4%; 0-14 = 19,8% x 24,1%; idade mediana 35; Coqueiro Baixo 53, Uiramutã 15; +80% em 12 anos, conta nossa) | IBGE, Censo 2022, "População por idade e sexo" (Primeiros Resultados), slides de índice de envelhecimento, grupos etários e idade mediana |
+| CF-0074 | 02/12 19h | Carrossel | Garantia legal x estendida (art. 24 independe de termo; art. 26 30/90 dias da entrega, oculto quando aparece; art. 18 § 1º 30 dias para sanar, troca/devolução/abatimento; art. 50 contratual complementar, termo escrito + manual; art. 39, I venda casada) | Lei 8.078/1990, texto atualizado da Câmara |
 
 ## Fila (carrossel 19h · Reel 12h)
 
@@ -217,6 +219,11 @@ proteção, 20% fatos que parecem mentira, 10% checagem de virais. Nunca repetir
 
 - 23/11 (ciclo integrado): CF-0054 e CF-0055 são Trial Reels (só não seguidores no início), em horário extra (21h), para testar se a abertura curta (2,4 s) reduz a taxa de pulo. Reaproveitam apuração já publicada; nenhum número novo. CF-0056 fica no BANCO RESERVA (posts/cf0056): usar em dia em que as fontes não abrirem, antes de deixar o dia sem post; perto do Natal (troca de presente). Procon-SP lido na Agência Brasil (26/12/2022): "não obriga a loja ou o fornecedor a fazer uma troca por motivo de gosto ou tamanho".
 
+- 01/12 (cartão mínimo, adiada de novo para 02/12): a busca só trouxe matérias e notas de estatísticas monetárias antigas (202606 e anteriores, que não trazem a taxa do rotativo); nenhuma nota do BC com dados de out/2026 nos resultados. Segue pendente.
+- 01/12 (CF-0073): PDF "População por idade e sexo" do Censo 2022 (agenciadenoticias.ibge.gov.br/media/.../ca93b770...pdf). Índice de envelhecimento 55,2 e 30,7 lido em dois gráficos (série 1980-2022 e Grandes Regiões). Percentuais de 65+ (10,9/7,4) e 0-14 (19,8/24,1) vêm de rótulos de gráfico; ordem conferida pela conta 10,9 ÷ 19,8 = 55,1 e 7,4 ÷ 24,1 = 30,7 (batem com o índice). Idade mediana 35 do gráfico por Grandes Regiões (2010 = 29 não usado por depender só da ordem dos rótulos); Coqueiro Baixo 53 e Uiramutã 15 literais. Número absoluto de idosos não está no PDF e não foi usado; 57,4% citado na imprensa não usado.
+- 01/12 (CF-0074): CDC no texto atualizado da Câmara (página truncada no art. 51, todos os dispositivos usados aparecem antes). Seguro de garantia estendida (regras da Susep) fora da pauta; o post não afirma que a estendida é inútil.
+- 01/12 (stories A de 02/12, st1202a/b/c, execução manual): "Chuta aí" sobre o CF-0051 (golpe do falso emprego), Reel com maior retenção em 3 s na semana 23-29/11 (66,7% em painel/reels.csv). Sem números; fonte: glossário MJSP/Febraban, item 17, conferido em 22/11.
+
 ## Fila 25 a 30/11 (ciclo de 23/11) — cada pauta só sai se a fonte primária confirmar
 
 | Data | Formato | Pauta (nº no banco do doc do ciclo) | Onde apurar |
@@ -240,4 +247,6 @@ proteção, 20% fatos que parecem mentira, 10% checagem de virais. Nunca repetir
 | --- | --- | --- | --- |
 | 01/12 12h ✔ CF-0071 | Reel | Golpe do falso empréstimo | Glossário MJSP/Febraban, item 18 |
 | 01/12 19h ✔ CF-0072 | Carrossel | Multa por atraso: teto de 2% (CDC art. 52) | CDC, art. 52; Lei 9.298/1996 |
+| 02/12 12h ✔ CF-0073 | Reel | Índice de envelhecimento no Censo 2022 | IBGE, Censo 2022, População por idade e sexo |
+| 02/12 19h ✔ CF-0074 | Carrossel | Garantia legal x garantia estendida | CDC, arts. 18, 24, 26, 39 e 50 |
 | pendente | Carrossel | Pagar só o mínimo do cartão: a conta (#2) | Banco Central, Estatísticas Monetárias e de Crédito (nota com dados de out/2026) |
