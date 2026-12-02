@@ -58,6 +58,8 @@
 - 01/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (previsibilidade do custo de energia e planejamento de investimento, preço e expansão)
 - 02/12 (9h): Aneel homologa as bandeiras tarifárias anualmente, considerando previsão de custos da geração termelétrica e exposição aos preços de liquidação do mercado de curto prazo (Decreto 8.401/2015, art. 2º, redação do Decreto 10.114/2019; texto atualizado da Câmara)
 - 02/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (Shopping Gallo, 662 kWp, número da legenda)
+- 03/12 (9h): vedada a suspensão do fornecimento após 90 dias contados da fatura vencida e não paga; contagem suspensa durante impedimento judicial (REN Aneel 1.000/2021, art. 357; texto compilado em cópia da Cemig, alterações até REN 1.101/2024)
+- 03/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (planejar infraestrutura elétrica junto com a estratégia de energia, sem números)
 
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
@@ -100,3 +102,4 @@
 - 30/11: a cobrança do fio B na GD incide sobre toda a geração (Lei 14.300/2022, art. 27, caput: percentuais sobre "toda a energia elétrica ativa compensada"; Senado)
 - 01/12: na Tarifa Branca o horário caro vale todos os dias (Aneel, "Tarifa Branca", mod. 12/11/2026: fins de semana e feriados nacionais sempre tarifa fora de ponta)
 - 02/12: o dinheiro da bandeira fica com o governo (Decreto 8.401/2015, arts. 1º, 3º e 4º: distribuidoras recolhem para a Conta Centralizadora dos Recursos de Bandeiras Tarifárias, criada e mantida pela CCEE, que repassa às distribuidoras; texto atualizado da Câmara)
+- 03/12: a distribuidora pode cortar a luz por atraso a qualquer dia, sem avisar (REN Aneel 1.000/2021, art. 359: suspensão por inadimplemento das 8h às 18h, vedada às sextas, sábados, domingos, vésperas de feriados e feriados; art. 360, § 1º, II: notificação com 15 dias; texto compilado em cópia da Cemig)
