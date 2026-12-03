@@ -60,6 +60,8 @@
 - 02/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (Shopping Gallo, 662 kWp, número da legenda)
 - 03/12 (9h): vedada a suspensão do fornecimento após 90 dias contados da fatura vencida e não paga; contagem suspensa durante impedimento judicial (REN Aneel 1.000/2021, art. 357; texto compilado em cópia da Cemig, alterações até REN 1.101/2024)
 - 03/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (planejar infraestrutura elétrica junto com a estratégia de energia, sem números)
+- 04/12: religação normal após suspensão: até 24 h em área urbana e 48 h em área rural (REN Aneel 1.000/2021, art. 362, IV e V; texto compilado em cópia da Cemig)
+- 04/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (homologada em mais de 70 fundos de investimento; estruturação financeira junto com a engenharia, número da legenda)
 
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
@@ -103,3 +105,4 @@
 - 01/12: na Tarifa Branca o horário caro vale todos os dias (Aneel, "Tarifa Branca", mod. 12/11/2026: fins de semana e feriados nacionais sempre tarifa fora de ponta)
 - 02/12: o dinheiro da bandeira fica com o governo (Decreto 8.401/2015, arts. 1º, 3º e 4º: distribuidoras recolhem para a Conta Centralizadora dos Recursos de Bandeiras Tarifárias, criada e mantida pela CCEE, que repassa às distribuidoras; texto atualizado da Câmara)
 - 03/12: a distribuidora pode cortar a luz por atraso a qualquer dia, sem avisar (REN Aneel 1.000/2021, art. 359: suspensão por inadimplemento das 8h às 18h, vedada às sextas, sábados, domingos, vésperas de feriados e feriados; art. 360, § 1º, II: notificação com 15 dias; texto compilado em cópia da Cemig)
+- 04/12: quem tem Tarifa Social não paga nada de energia (Lei 12.212/2010, art. 1º, I e II, redação da Lei 15.235/2025: 100% de desconto só até 80 kWh/mês, 0% acima; texto atualizado da Câmara)
