@@ -62,6 +62,8 @@
 - 03/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (planejar infraestrutura elétrica junto com a estratégia de energia, sem números)
 - 04/12: religação normal após suspensão: até 24 h em área urbana e 48 h em área rural (REN Aneel 1.000/2021, art. 362, IV e V; texto compilado em cópia da Cemig)
 - 04/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (homologada em mais de 70 fundos de investimento; estruturação financeira junto com a engenharia, número da legenda)
+- 05/12 (9h): orçamento de conexão gratuito em até 15 dias (sem geração ou microgeração, < 69 kV, sem obra), 30 dias com obra, 45 dias nos demais casos, contados da solicitação (REN Aneel 1.000/2021, art. 64, I a III; texto compilado em cópia da Cemig, alterações até REN 1.101/2024)
+- 05/12 (19h05, sem post no feed): distribuidora deve oferecer pelo menos 6 datas de vencimento, distribuídas ao longo do mês (art. 338); vencimento pelo menos 5 dias úteis após a apresentação da fatura, 10 para poder público, iluminação pública e serviço público (art. 337) (REN Aneel 1.000/2021; mesma cópia da Cemig)
 
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
@@ -106,3 +108,4 @@
 - 02/12: o dinheiro da bandeira fica com o governo (Decreto 8.401/2015, arts. 1º, 3º e 4º: distribuidoras recolhem para a Conta Centralizadora dos Recursos de Bandeiras Tarifárias, criada e mantida pela CCEE, que repassa às distribuidoras; texto atualizado da Câmara)
 - 03/12: a distribuidora pode cortar a luz por atraso a qualquer dia, sem avisar (REN Aneel 1.000/2021, art. 359: suspensão por inadimplemento das 8h às 18h, vedada às sextas, sábados, domingos, vésperas de feriados e feriados; art. 360, § 1º, II: notificação com 15 dias; texto compilado em cópia da Cemig)
 - 04/12: quem tem Tarifa Social não paga nada de energia (Lei 12.212/2010, art. 1º, I e II, redação da Lei 15.235/2025: 100% de desconto só até 80 kWh/mês, 0% acima; texto atualizado da Câmara)
+- 05/12: cobrança a mais na conta de luz volta só pelo valor pago (REN Aneel 1.000/2021, art. 323, § 2º, I a III: devolução em dobro, independentemente de dolo ou culpa, com IPCA e juros de 1% a.m.; § 3º: simples se a distribuidora comprovar causa exclusiva do consumidor ou de terceiro em condições definidas; cópia da Cemig)
