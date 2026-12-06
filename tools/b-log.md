@@ -66,6 +66,8 @@
 - 05/12 (19h05, sem post no feed): distribuidora deve oferecer pelo menos 6 datas de vencimento, distribuídas ao longo do mês (art. 338); vencimento pelo menos 5 dias úteis após a apresentação da fatura, 10 para poder público, iluminação pública e serviço público (art. 337) (REN Aneel 1.000/2021; mesma cópia da Cemig)
 - 06/12 (9h): vistoria e instalação do medidor pela distribuidora em até 5 dias úteis (< 2,3 kV), 10 (2,3 a < 69 kV) e 15 (≥ 69 kV) (REN Aneel 1.000/2021, art. 91, I a III; cópia compilada da Cemig)
 - 06/12 (19h05, sem post no feed): alteração de titularidade em até 3 dias úteis na área urbana e 5 na rural (REN Aneel 1.000/2021, art. 138, § 4º; mesma cópia)
+- 07/12 (9h): reclamação resolvida em até 5 dias úteis sem visita técnica e 10 dias úteis nas demais situações, contados do protocolo (REN Aneel 1.000/2021, art. 408; cópia compilada da Cemig, sem nota de alteração)
+- 07/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (telhado como ponto de partida: estrutura, carga e estanqueidade, sem números)
 
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
@@ -112,3 +114,4 @@
 - 04/12: quem tem Tarifa Social não paga nada de energia (Lei 12.212/2010, art. 1º, I e II, redação da Lei 15.235/2025: 100% de desconto só até 80 kWh/mês, 0% acima; texto atualizado da Câmara)
 - 05/12: cobrança a mais na conta de luz volta só pelo valor pago (REN Aneel 1.000/2021, art. 323, § 2º, I a III: devolução em dobro, independentemente de dolo ou culpa, com IPCA e juros de 1% a.m.; § 3º: simples se a distribuidora comprovar causa exclusiva do consumidor ou de terceiro em condições definidas; cópia da Cemig)
 - 06/12: a distribuidora só encerra o contrato depois que eu quitar as dívidas (REN Aneel 1.000/2021, art. 140, § 6º: não pode condicionar o encerramento à quitação ou negociação de débitos, pode apenas informar os débitos do titular; cópia da Cemig)
+- 07/12: se o pedido não tem prazo na regra da Aneel, a distribuidora responde quando quiser (REN Aneel 1.000/2021, art. 409: demandas sem prazo expresso na regulação, até 30 dias; cópia da Cemig)
