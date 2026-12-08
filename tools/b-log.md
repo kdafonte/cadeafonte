@@ -69,6 +69,9 @@
 - 07/12 (9h): reclamação resolvida em até 5 dias úteis sem visita técnica e 10 dias úteis nas demais situações, contados do protocolo (REN Aneel 1.000/2021, art. 408; cópia compilada da Cemig, sem nota de alteração)
 - 07/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (telhado como ponto de partida: estrutura, carga e estanqueidade, sem números)
 
+- 09/12 (9h): ressarcimento de danos elétricos: pedido em até 5 anos da data provável do dano (art. 602); verificação em até 10 dias, 1 dia útil se o equipamento guarda alimentos perecíveis ou medicamentos (art. 613); resultado em 15 dias se o pedido sair em até 90 dias do dano, 30 dias nos demais (art. 617); ressarcimento em até 20 dias (art. 618, II) (REN Aneel 1.000/2021; cópia compilada da Cemig; prazos batem com a cartilha da AGR-GO)
+- 09/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (sustentabilidade e resultado não são opostos, sem números)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -117,3 +120,4 @@
 - 07/12: se o pedido não tem prazo na regra da Aneel, a distribuidora responde quando quiser (REN Aneel 1.000/2021, art. 409: demandas sem prazo expresso na regulação, até 30 dias; cópia da Cemig)
 - 08/12: microgeração distribuída vai até 75 kW; minigeração acima de 75 kW até 5 MW (despacháveis) ou 3 MW (não despacháveis) (Lei 14.300/2022, art. 1º, XI e XIII; Planalto)
 - 08/12: em dia nublado o painel não gera nada (CRESESB/Cepel, Tutorial de Energia Solar Fotovoltaica 2006, p. 8: radiação no solo tem componente direta e difusa; p. 20: corrente cresce linearmente com a intensidade luminosa; sem números)
+- 09/12: sem nota fiscal a distribuidora não ressarce aparelho queimado (REN Aneel 1.000/2021, art. 602, VI e § 1º: em pedidos feitos em até 90 dias do dano, a distribuidora não pode exigir a nota fiscal de compra nem o termo; § 2º dispensa também se o aparelho estiver na relação de carga; cópia da Cemig)
