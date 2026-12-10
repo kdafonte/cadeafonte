@@ -73,6 +73,8 @@
 - 09/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (sustentabilidade e resultado não são opostos, sem números)
 - 10/12 (9h): atraso na conta de luz: multa de até 2%, juros de mora de 1% ao mês pro rata die e IPCA; vencimento em sábado, domingo ou feriado pago no 1º dia útil seguinte não é atraso (REN Aneel 1.000/2021, art. 343, caput e §§ 1º e 3º; cópia da Cemig)
 - 10/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (agronegócio, cada operação rural tem perfil próprio, solução começa pelo diagnóstico, sem números)
+- 11/12 (9h): medidor retirado sem substituição imediata (inclusive defeito): período sem medição faturado pela média dos 12 últimos ciclos, sem cobrar reativo excedente; mais de 30 dias sem medidor por responsabilidade da distribuidora → faturamento pelo custo de disponibilidade (e demanda contratada, se aplicável) (REN Aneel 1.000/2021, art. 320; cópia compilada da Cemig)
+- 11/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (energia como ativo estratégico, não só despesa operacional: eficiência, previsibilidade financeira e competitividade, sem números)
 
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
@@ -124,3 +126,4 @@
 - 08/12: em dia nublado o painel não gera nada (CRESESB/Cepel, Tutorial de Energia Solar Fotovoltaica 2006, p. 8: radiação no solo tem componente direta e difusa; p. 20: corrente cresce linearmente com a intensidade luminosa; sem números)
 - 09/12: sem nota fiscal a distribuidora não ressarce aparelho queimado (REN Aneel 1.000/2021, art. 602, VI e § 1º: em pedidos feitos em até 90 dias do dano, a distribuidora não pode exigir a nota fiscal de compra nem o termo; § 2º dispensa também se o aparelho estiver na relação de carga; cópia da Cemig)
 - 10/12: a distribuidora pode exigir garantia de qualquer consumidor que atrasou (REN Aneel 1.000/2021, art. 345, caput: só com mais de uma fatura inadimplida em 12 meses, limitada ao débito; § 1º: não se aplica a residencial, rural residencial nem serviços públicos essenciais; cópia da Cemig)
+- 11/12: se a distribuidora cobrou a menos, pode cobrar tudo de anos atrás (REN Aneel 1.000/2021, art. 323, I: faturamento a menor ou ausência de faturamento, cobrança limitada aos 3 últimos ciclos imediatamente anteriores ao vigente; art. 324: erros atribuíveis ao consumidor têm regra própria; cópia da Cemig)
