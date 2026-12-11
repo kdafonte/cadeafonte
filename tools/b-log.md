@@ -75,6 +75,8 @@
 - 10/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (agronegócio, cada operação rural tem perfil próprio, solução começa pelo diagnóstico, sem números)
 - 11/12 (9h): medidor retirado sem substituição imediata (inclusive defeito): período sem medição faturado pela média dos 12 últimos ciclos, sem cobrar reativo excedente; mais de 30 dias sem medidor por responsabilidade da distribuidora → faturamento pelo custo de disponibilidade (e demanda contratada, se aplicável) (REN Aneel 1.000/2021, art. 320; cópia compilada da Cemig)
 - 11/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (energia como ativo estratégico, não só despesa operacional: eficiência, previsibilidade financeira e competitividade, sem números)
+- 12/12 (9h): leitura do grupo B em intervalos de aproximadamente 30 dias, mínimo 27 e máximo 33; primeiro faturamento ou remanejamento de rota: 15 a 47 dias (REN Aneel 1.000/2021, art. 260, caput e § 1º; cópia compilada da Cemig, sem nota de alteração)
+- 12/12 (19h05, sem post no feed): grupo B em zona rural: leitura em intervalos de até 12 ciclos consecutivos (art. 271); faturamento mensal pela leitura, autoleitura ou média dos 12 últimos ciclos (art. 288) (REN Aneel 1.000/2021; mesma cópia)
 
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
@@ -127,3 +129,5 @@
 - 09/12: sem nota fiscal a distribuidora não ressarce aparelho queimado (REN Aneel 1.000/2021, art. 602, VI e § 1º: em pedidos feitos em até 90 dias do dano, a distribuidora não pode exigir a nota fiscal de compra nem o termo; § 2º dispensa também se o aparelho estiver na relação de carga; cópia da Cemig)
 - 10/12: a distribuidora pode exigir garantia de qualquer consumidor que atrasou (REN Aneel 1.000/2021, art. 345, caput: só com mais de uma fatura inadimplida em 12 meses, limitada ao débito; § 1º: não se aplica a residencial, rural residencial nem serviços públicos essenciais; cópia da Cemig)
 - 11/12: se a distribuidora cobrou a menos, pode cobrar tudo de anos atrás (REN Aneel 1.000/2021, art. 323, I: faturamento a menor ou ausência de faturamento, cobrança limitada aos 3 últimos ciclos imediatamente anteriores ao vigente; art. 324: erros atribuíveis ao consumidor têm regra própria; cópia da Cemig)
+
+- 12/12: só o leiturista da distribuidora pode ler o medidor (REN Aneel 1.000/2021, art. 398, VIII: site da distribuidora deve trazer meios para autoleitura, caso oferecida; art. 271, par. único: autoleitura nos ciclos sem leitura em zona rural; cópia da Cemig)
