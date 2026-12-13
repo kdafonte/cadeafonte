@@ -102,6 +102,8 @@ política só com aprovação humana.
 | CF-0094 | 12/12 19h | Carrossel | 9 feriados nacionais na lei (7 da Lei 662/1949 + 12/10 + 20/11); Carnaval, 24/12 e 31/12 fora; estados: data magna; municípios: até 4 religiosos incl. Sexta-Feira da Paixão + centenário | Lei 662/1949, art. 1º (red. Lei 10.607/2002); Lei 6.802/1980, art. 1º; Lei 14.759/2023, art. 1º; Lei 9.093/1995, arts. 1º e 2º |
 | CF-0095 | 13/12 12h | Reel | Quantos quilombolas o Brasil tem? (cerca de 1,3 mi = 0,65% da população; 1.696 de 5.568 municípios = 30,5%, conta nossa; BA 397.059 (29,90%) + MA 269.074 (20,26%) = 50,16%; 12,6% em territórios delimitados; 4,3% em titulados) | IBGE, Censo 2022: Quilombolas, Agência IBGE (27/07/2023) |
 | CF-0096 | 13/12 19h | Carrossel | Férias na CLT (faltas: 30/24/18/12 dias; até 3 partes, uma ≥ 14 e demais ≥ 5 dias, com concordância; início vedado 2 dias antes de feriado ou repouso; aviso escrito 30 dias; pagamento até 2 dias antes; abono de 1/3 = 10 de 30 dias, pedido até 15 dias antes do fim do período aquisitivo; 1/3 constitucional) | CLT, arts. 130, 134 §§ 1º e 3º, 135, 143 e 145 (Planalto, compilado); Constituição, art. 7º, XVII (Câmara) |
+| CF-0097 | 14/12 12h | Reel | Golpe do falso investimento: sites falsos e perfis fictícios oferecendo oportunidades de investimento; comprovantes forjados, depoimentos falsos, falsos educadores financeiros, apps com rendimentos inexistentes; aplicar, pagar taxa para sacar ou comprar cripto (sem números) | MJSP e Febraban, Glossário de Tipologias de Fraudes e Golpes Digitais (out/2025), item 21 |
+| CF-0098 | 14/12 19h | Carrossel | Salário mensal até o 5º dia útil do mês seguinte (art. 459 § 1º); período ≤ 1 mês salvo comissões, percentagens, gratificações; pagamento em dia útil, no local e horário de trabalho salvo depósito (art. 465); comprovante de depósito tem força de recibo (art. 464); desconto só por adiantamento, lei ou contrato coletivo (art. 462) | CLT, arts. 459, 462, 464 e 465, texto compilado (Planalto) |
 
 ## Fila (carrossel 19h · Reel 12h)
 
@@ -286,6 +288,10 @@ proteção, 20% fatos que parecem mentira, 10% checagem de virais. Nunca repetir
 - 12/12 (stories C de 13/12, st1213a/b/c, execução manual): "Sabia ou não sabia?" sobre os 9 feriados nacionais (CF-0094, publicado em 12/12); tela c = enquete da semana.
 - 08/12 (stories A de 09/12, st1209a/b/c, execução manual): "Chuta aí" sobre o CF-0071 (golpe do falso empréstimo), Reel com maior retenção em 3 s na semana 30/11-06/12 (66,7% em painel/reels.csv). Item 18 do glossário relido em 08/12. Sem números.
 - 08/12 (reserva): 3 peças disponíveis; nenhuma peça extra necessária.
+- 13/12 (CF-0097): glossário MJSP/Febraban (out/2025, gov.br/mj) relido; item 21 "Falso Investimento" em trechos literais curtos (atrai investidores por sites falsos ou perfis fictícios em redes sociais; oferece oportunidades de investimento; comprovantes forjados, vídeos falsos de depoimentos, falsos educadores financeiros, imagens manipuladas de contas, apps com rendimentos inexistentes; vítima induzida a aplicar, pagar taxas para saque ou comprar criptomoeda; promessas de ganhos rápidos, vantajosos e sem risco). Item sem variações, números ou dicas; tela "O que a gente faria" identificada como dica nossa. CTA de envio.
+- 13/12 (CF-0098): CLT compilada no Planalto (del5452compilado) lida: art. 459 caput ("não deve ser estipulado por período superior a 1 (um) mês", salvo comissões, percentagens e gratificações) e § 1º ("o mais tardar, até o quinto dia útil do mês subsequente ao vencido", redação da Lei 7.855/1989), sem § 2º nem revogação; art. 462 caput (adiantamentos, dispositivos de lei ou contrato coletivo); art. 464 caput e par. único (Lei 9.528/1997); art. 465 (Lei 9.528/1997; dia útil, local e horário, ou imediatamente após, salvo depósito). Não afirmamos se sábado conta como dia útil (não está no art. 459). Sem contas. Risco baixo; agendado como público. CTA de salvamento.
+- 13/12 (cartão mínimo, pauta #2): não tentada nesta execução; segue pendente.
+- 13/12 (reserva): 3 peças disponíveis; nenhuma peça extra necessária. Dúvidas de seguidores: fila vazia. Segunda-feira (14/12): sem stories interativos.
 
 ## Fila 25 a 30/11 (ciclo de 23/11) — cada pauta só sai se a fonte primária confirmar
 
@@ -338,3 +344,6 @@ proteção, 20% fatos que parecem mentira, 10% checagem de virais. Nunca repetir
 
 | 13/12 12h ✔ CF-0095 | Reel | Quilombolas no Censo 2022 | IBGE, Agência IBGE, notícia 37488 |
 | 13/12 19h ✔ CF-0096 | Carrossel | Férias na CLT: faltas, divisão, aviso, abono | CLT, arts. 130-145 (Planalto); CF, art. 7º, XVII |
+
+| 14/12 12h ✔ CF-0097 | Reel | Golpe do falso investimento | Glossário MJSP/Febraban, item 21 |
+| 14/12 19h ✔ CF-0098 | Carrossel | Prazo do salário na CLT (5º dia útil) | CLT, arts. 459, 462, 464, 465 (Planalto) |

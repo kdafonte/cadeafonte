@@ -79,6 +79,8 @@
 - 12/12 (19h05, sem post no feed): grupo B em zona rural: leitura em intervalos de até 12 ciclos consecutivos (art. 271); faturamento mensal pela leitura, autoleitura ou média dos 12 últimos ciclos (art. 288) (REN Aneel 1.000/2021; mesma cópia)
 - 13/12 (9h): prazo de serviço da Anexo IV descumprido → distribuidora credita compensação na fatura em até 2 ciclos de faturamento; vários descumprimentos no mês se somam (REN Aneel 1.000/2021, art. 440; cópia compilada da Cemig)
 - 13/12 (19h05, sem post no feed): suspensão indevida → religação em até 4 horas (art. 362, I, Anexo IV) e crédito de compensação na fatura (art. 441) (REN Aneel 1.000/2021; mesma cópia)
+- 14/12 (9h): prazo para cobrança de faturas em atraso é de até 60 meses (REN Aneel 1.000/2021, art. 347; cópia compilada da Cemig)
+- 14/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (escolha do módulo para a cobertura, superfície clara da laje, sem números)
 
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
@@ -134,3 +136,4 @@
 
 - 12/12: só o leiturista da distribuidora pode ler o medidor (REN Aneel 1.000/2021, art. 398, VIII: site da distribuidora deve trazer meios para autoleitura, caso oferecida; art. 271, par. único: autoleitura nos ciclos sem leitura em zona rural; cópia da Cemig)
 - 13/12: se eu não consumir nada a conta vem zerada (REN Aneel 1.000/2021, art. 290: grupo B faturado pelo maior valor entre consumo e custo de disponibilidade; art. 291: 30 kWh mono ou bifásico a 2 condutores, 50 kWh bifásico a 3, 100 kWh trifásico; cópia da Cemig)
+- 14/12: para ligar a luz no meu nome preciso pagar a dívida do morador anterior (REN Aneel 1.000/2021, art. 346, I a III: distribuidora não pode condicionar ligação, alteração de titularidade etc. a débito não autorizado ou de terceiro, termo de assunção ou transferência de débito de terceiro; § 1º: exceção se comprovar aquisição de estabelecimento com continuidade da mesma atividade; cópia da Cemig)
