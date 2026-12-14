@@ -82,6 +82,9 @@
 - 14/12 (9h): prazo para cobrança de faturas em atraso é de até 60 meses (REN Aneel 1.000/2021, art. 347; cópia compilada da Cemig)
 - 14/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (escolha do módulo para a cobertura, superfície clara da laje, sem números)
 
+- 15/12 (9h): interrupção programada exige aviso prévio: 72 horas para as demais unidades; 3 dias úteis para grupo A < 500 kW e grupo B com atividade comercial ou industrial, mediante cadastro prévio; 5 dias úteis para grupo A ≥ 500 kW e unidades com equipamentos de autonomia limitada, entre outros (REN Aneel 1.000/2021, art. 436, I a III; cópia compilada da Cemig)
+- 15/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (custo de uma hora parada; armazenamento, geração própria e manutenção, sem números)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -137,3 +140,4 @@
 - 12/12: só o leiturista da distribuidora pode ler o medidor (REN Aneel 1.000/2021, art. 398, VIII: site da distribuidora deve trazer meios para autoleitura, caso oferecida; art. 271, par. único: autoleitura nos ciclos sem leitura em zona rural; cópia da Cemig)
 - 13/12: se eu não consumir nada a conta vem zerada (REN Aneel 1.000/2021, art. 290: grupo B faturado pelo maior valor entre consumo e custo de disponibilidade; art. 291: 30 kWh mono ou bifásico a 2 condutores, 50 kWh bifásico a 3, 100 kWh trifásico; cópia da Cemig)
 - 14/12: para ligar a luz no meu nome preciso pagar a dívida do morador anterior (REN Aneel 1.000/2021, art. 346, I a III: distribuidora não pode condicionar ligação, alteração de titularidade etc. a débito não autorizado ou de terceiro, termo de assunção ou transferência de débito de terceiro; § 1º: exceção se comprovar aquisição de estabelecimento com continuidade da mesma atividade; cópia da Cemig)
+- 15/12: selo A na etiqueta quer dizer que o aparelho gasta pouco (Inmetro, notícia de 13/11/2026: A = maior eficiência, mas geladeira grande A pode consumir mais que pequena A; comparar modelos de capacidade semelhante; ENCE informa consumo em kWh)

@@ -104,6 +104,8 @@ política só com aprovação humana.
 | CF-0096 | 13/12 19h | Carrossel | Férias na CLT (faltas: 30/24/18/12 dias; até 3 partes, uma ≥ 14 e demais ≥ 5 dias, com concordância; início vedado 2 dias antes de feriado ou repouso; aviso escrito 30 dias; pagamento até 2 dias antes; abono de 1/3 = 10 de 30 dias, pedido até 15 dias antes do fim do período aquisitivo; 1/3 constitucional) | CLT, arts. 130, 134 §§ 1º e 3º, 135, 143 e 145 (Planalto, compilado); Constituição, art. 7º, XVII (Câmara) |
 | CF-0097 | 14/12 12h | Reel | Golpe do falso investimento: sites falsos e perfis fictícios oferecendo oportunidades de investimento; comprovantes forjados, depoimentos falsos, falsos educadores financeiros, apps com rendimentos inexistentes; aplicar, pagar taxa para sacar ou comprar cripto (sem números) | MJSP e Febraban, Glossário de Tipologias de Fraudes e Golpes Digitais (out/2025), item 21 |
 | CF-0098 | 14/12 19h | Carrossel | Salário mensal até o 5º dia útil do mês seguinte (art. 459 § 1º); período ≤ 1 mês salvo comissões, percentagens, gratificações; pagamento em dia útil, no local e horário de trabalho salvo depósito (art. 465); comprovante de depósito tem força de recibo (art. 464); desconto só por adiantamento, lei ou contrato coletivo (art. 462) | CLT, arts. 459, 462, 464 e 465, texto compilado (Planalto) |
+| CF-0099 | 15/12 12h | Reel | O Brasil tem 11,4 mi de domicílios vagos (sem ninguém morando); +87% de 2010 a 2022; 6,7 mi de uso ocasional (+70%); 18 mi não ocupados ≈ 19,9% de 90,5 mi permanentes (conta nossa); 72,4 mi ocupados; moradores por domicílio 3,31 → 2,79; maiores % de vagos: São João do Jaguaribe (CE) 29,1%, Canavieira (PI) 28,1%, Bom Sucesso (PB) 27,2% | IBGE, Censo 2022, Agência IBGE, notícia 37238 (28/06/2023, atual. 27/10/2023) |
+| CF-0100 | 15/12 19h | Carrossel | Lei do Estágio: recesso de 30 dias para estágio ≥ 1 ano, de preferência nas férias, remunerado com bolsa, proporcional < 1 ano (art. 13); jornada 4h/20h e 6h/30h, metade nas provas (art. 10); bolsa e auxílio-transporte compulsórios no não obrigatório, valor acordado (art. 12); seguro contra acidentes (art. 9º, IV); máx. 2 anos na mesma concedente salvo PcD (art. 11); descumprimento caracteriza vínculo (art. 3º, § 2º) | Lei 11.788/2008, texto compilado (Planalto) |
 
 ## Fila (carrossel 19h · Reel 12h)
 
@@ -293,6 +295,10 @@ proteção, 20% fatos que parecem mentira, 10% checagem de virais. Nunca repetir
 - 13/12 (cartão mínimo, pauta #2): não tentada nesta execução; segue pendente.
 - 13/12 (reserva): 3 peças disponíveis; nenhuma peça extra necessária. Dúvidas de seguidores: fila vazia. Segunda-feira (14/12): sem stories interativos.
 
+- 14/12 (CF-0099): Agência IBGE, notícia 37238 ("País tem 90 milhões de domicílios, 34% a mais que em 2010", 28/06/2023, atual. 27/10/2023) lida: 90,7 mi domicílios (67,5 mi em 2010); 90,5 mi particulares permanentes; 72,4 mi ocupados (+26%); vagos +87% → 11,4 mi; uso ocasional +70% → 6,7 mi; não ocupados +80% → 18 mi; moradores 3,31 → 2,79; municípios com maior % de vagos: São João do Jaguaribe (CE) 29,1%, Canavieira (PI) 28,1%, Bom Sucesso (PB) 27,2%. Definição de vago em fala do gerente do IBGE ("não há ninguém morando"); exemplo de veraneio para uso ocasional parafraseado da mesma fala. Página não dá valor absoluto de vagos em 2010 nem explica a alta. Conta nossa: 18 ÷ 90,5 ≈ 19,9%. CTA de curiosidade (pergunta).
+- 14/12 (CF-0100): Lei 11.788/2008 no Planalto (texto compilado) lida: art. 3º caput e § 2º; art. 9º, IV (parágrafo único substituído pelos §§ 1º e 2º da Lei 14.913/2024, não usados); art. 10, I, II e § 2º (§ 1º, 40 h em cursos alternados, não usado na arte); art. 11; art. 12 caput ("que venha a ser acordada") e § 1º; art. 13 caput e §§ 1º e 2º. Sem marcação de alteração nos arts. 10 a 13. Art. 17 (proporção de estagiários) lido mas não usado (dúvida sobre o alcance do § 4º). CTA de salvamento.
+- 14/12 (reserva): 3 peças disponíveis; nenhuma peça extra necessária. Dúvidas de seguidores: fila vazia. Terça-feira (15/12): sem stories interativos.
+
 ## Fila 25 a 30/11 (ciclo de 23/11) — cada pauta só sai se a fonte primária confirmar
 
 | Data | Formato | Pauta (nº no banco do doc do ciclo) | Onde apurar |
@@ -347,3 +353,6 @@ proteção, 20% fatos que parecem mentira, 10% checagem de virais. Nunca repetir
 
 | 14/12 12h ✔ CF-0097 | Reel | Golpe do falso investimento | Glossário MJSP/Febraban, item 21 |
 | 14/12 19h ✔ CF-0098 | Carrossel | Prazo do salário na CLT (5º dia útil) | CLT, arts. 459, 462, 464, 465 (Planalto) |
+
+| 15/12 12h ✔ CF-0099 | Reel | Domicílios vagos no Censo 2022 | IBGE, Agência IBGE, notícia 37238 |
+| 15/12 19h ✔ CF-0100 | Carrossel | Lei do Estágio: recesso, jornada, bolsa, duração | Lei 11.788/2008 (Planalto) |
