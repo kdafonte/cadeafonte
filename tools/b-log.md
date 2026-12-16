@@ -88,6 +88,9 @@
 - 16/12 (9h): inspeção do sistema de medição a pedido do consumidor; distribuidora faz em até 30 dias da solicitação e envia o relatório ao solicitante (REN Aneel 1.000/2021, arts. 248, 250 e 252, IV; cópia compilada da Cemig, sem nota de alteração)
 - 16/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele ("Não decidir também é uma estratégia — normalmente a mais cara", sem números)
 
+- 17/12 (9h): distribuidora deve oferecer pelo menos 6 datas de vencimento distribuídas ao longo do mês; vencimento alterável no espaço do consumidor na internet; fatura apresentada com pelo menos 5 dias úteis de antecedência (10 para poder público, iluminação e serviço público) (REN Aneel 1.000/2021, arts. 337, 386, VII, 396, VII e 341, par. único; cópia compilada da Cemig)
+- 17/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (usina grande é ativo; monitoramento contínuo transforma geração em gestão, sem números)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -145,3 +148,4 @@
 - 14/12: para ligar a luz no meu nome preciso pagar a dívida do morador anterior (REN Aneel 1.000/2021, art. 346, I a III: distribuidora não pode condicionar ligação, alteração de titularidade etc. a débito não autorizado ou de terceiro, termo de assunção ou transferência de débito de terceiro; § 1º: exceção se comprovar aquisição de estabelecimento com continuidade da mesma atividade; cópia da Cemig)
 - 15/12: selo A na etiqueta quer dizer que o aparelho gasta pouco (Inmetro, notícia de 13/11/2026: A = maior eficiência, mas geladeira grande A pode consumir mais que pequena A; comparar modelos de capacidade semelhante; ENCE informa consumo em kWh)
 - 16/12: se eu pedir inspeção do medidor, o custo é sempre meu (REN Aneel 1.000/2021, art. 254, I: consumidor paga só se solicitou, medidor funcionando adequadamente e sem inadequação da distribuidora; IV: distribuidora paga nos demais casos; cópia da Cemig)
+- 17/12: a distribuidora pode me obrigar a receber a conta só por e-mail (REN Aneel 1.000/2021, art. 333, I e II, §§ 1º e 2º: padrão impresso no endereço; digital só com concordância prévia, por termo de adesão; opção alterável a qualquer tempo; cópia da Cemig)

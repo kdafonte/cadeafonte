@@ -108,6 +108,8 @@ política só com aprovação humana.
 | CF-0100 | 15/12 19h | Carrossel | Lei do Estágio: recesso de 30 dias para estágio ≥ 1 ano, de preferência nas férias, remunerado com bolsa, proporcional < 1 ano (art. 13); jornada 4h/20h e 6h/30h, metade nas provas (art. 10); bolsa e auxílio-transporte compulsórios no não obrigatório, valor acordado (art. 12); seguro contra acidentes (art. 9º, IV); máx. 2 anos na mesma concedente salvo PcD (art. 11); descumprimento caracteriza vínculo (art. 3º, § 2º) | Lei 11.788/2008, texto compilado (Planalto) |
 | CF-0101 | 16/12 12h | Reel | Golpe da falsa dívida: golpista se passa por representante de empresa ou instituição pública (telefone, página falsa, SMS, redes sociais), diz que é preciso quitar suposta dívida e pode oferecer desconto; variações Falsa Despesa, Cobrança Falsa; dicas nossas (não pagar pelo link/número recebido; procurar o canal oficial por conta própria; confirmar se a dívida existe) (sem números) | Glossário de Tipologias de Fraudes e Golpes Digitais, MJSP/Febraban (out/2025), item 9 |
 | CF-0102 | 16/12 19h | Carrossel | Trabalho noturno na CLT: hora de 52min30s (art. 73, § 1º); urbano 22h-5h (§ 2º); adicional de pelo menos 20% (caput, ressalva de revezamento semanal ou quinzenal citada); conta nossa 22h-5h = 420 min ÷ 52,5 = 8 horas noturnas; horário misto e prorrogações (§§ 4º e 5º); rural 25%, lavoura 21h-5h, pecuária 20h-4h (Lei 5.889/1973, art. 7º) | CLT, art. 73 (Planalto, compilado, red. DL 9.666/1946); Lei 5.889/1973, art. 7º (Planalto) |
+| CF-0103 | 17/12 12h | Reel | Censo 2022, cor ou raça: pardos 45,3% (92,1 mi), maior grupo pela 1ª vez desde 1991; brancos 43,5% (88,2 mi; 47,7% em 2010); pretos 10,2% (20,6 mi; 7,6% em 2010); indígenas 0,8%; amarelos 0,4% (1,1% em 2010, queda ligada à pergunta de confirmação de origem oriental); Norte 67,2% pardos x Sul 21,7%; Sul 72,6% brancos; Nordeste 13,0% pretos; autodeclaração | IBGE, Agência de Notícias, notícia 38726 em inglês (22/12/2023, atual. 19/01/2024) |
+| CF-0104 | 17/12 19h | Carrossel | 12 faltas sem desconto na CLT (art. 473, I a XII): luto até 2 dias; casamento até 3; nascimento/adoção/guarda 5; doação de sangue 1 a cada 12 meses; alistamento eleitoral até 2; serviço militar; vestibular; Justiça; representante sindical em organismo internacional; até 6 consultas na gravidez; 1 dia/ano consulta de filho até 6 anos; até 3 dias/12 meses exames preventivos de câncer; não conta como falta nas férias (art. 131, I); licença-paternidade 10 dias a partir de 01/01/2027, 15 em 2028, 20 em 2029 (Lei 15.371/2026) | CLT, arts. 473 e 131, I (Planalto, compilado); Agência Senado, 01/04/2026, sobre a Lei 15.371/2026 |
 
 ## Fila (carrossel 19h · Reel 12h)
 
@@ -305,6 +307,10 @@ proteção, 20% fatos que parecem mentira, 10% checagem de virais. Nunca repetir
 - 15/12 (cartão mínimo, pauta #2): segue pendente; busca só trouxe notas do BC de 2025 e matérias; nota com dados de nov/2026 deve sair no fim de dezembro.
 - 15/12 (stories A de 16/12, st1216a/b/c, execução manual): "Chuta aí" sobre o CF-0085 (esgoto no Censo 2022). Na semana 07-13/12, CF-0085 e CF-0087 empataram em retenção em 3 s (50,0%); escolhido o CF-0085 por ter número para a enquete. Só números já publicados (49 mi; 24,3%; 16,4 mi domicílios).
 - 15/12 (reserva): 3 peças disponíveis; nenhuma peça extra necessária. Dúvidas de seguidores: fila vazia.
+- 16/12 (CF-0103): notícia 38719 da Agência IBGE em português não abriu (client_error); versão em inglês (38726) lida. A página tem erros de digitação ("2020" por 2010 na fatia de brancos; "2.,7" no Nordeste) — esses números não foram usados. 0,8% de indígenas é o que a página traz para o Brasil. "Pela primeira vez desde 1991" está na própria página; valores de 1991 não aparecem e não foram usados. Tema tratado como dado estatístico, sem opinião.
+- 16/12 (CF-0104): CLT compilada no Planalto (del5452compilado, cópia de 15/12/2026) lida no trecho do art. 473 (caput pelo DL 229/1967; incisos I a XII; §§ 1º a 3º pelas Leis 15.156/2025 e 15.377/2026) e art. 131, I. O inciso III (5 dias) ainda não reflete a Lei 15.371/2026; cronograma 10/15/20 dias lido na Agência Senado (01/04/2026), texto da lei não aberto. § 2º (20 dias, Zika) não usado. "Pai, mãe, avós, filhos, netos" é paráfrase de ascendente/descendente.
+- 16/12 (cartão mínimo, pauta #2): não tentada nesta execução (nota do BC com dados de nov/2026 esperada para o fim de dezembro); segue pendente.
+- 16/12 (reserva): 3 peças disponíveis; nenhuma peça extra necessária. Dúvidas de seguidores: fila vazia. 17/12 é quinta: sem stories interativos; trial_reels: não.
 
 ## Fila 25 a 30/11 (ciclo de 23/11) — cada pauta só sai se a fonte primária confirmar
 
@@ -366,3 +372,6 @@ proteção, 20% fatos que parecem mentira, 10% checagem de virais. Nunca repetir
 
 | 16/12 12h ✔ CF-0101 | Reel | Golpe da falsa dívida | Glossário MJSP/Febraban, item 9 |
 | 16/12 19h ✔ CF-0102 | Carrossel | Trabalho noturno na CLT (52min30s, 20%; rural 25%) | CLT, art. 73; Lei 5.889/1973, art. 7º (Planalto) |
+
+| 17/12 12h ✔ CF-0103 | Reel | Cor ou raça no Censo 2022 | IBGE, Agência IBGE, notícia 38726 |
+| 17/12 19h ✔ CF-0104 | Carrossel | 12 faltas sem desconto (CLT art. 473) | CLT, arts. 473 e 131 (Planalto); Lei 15.371/2026 (Agência Senado) |
