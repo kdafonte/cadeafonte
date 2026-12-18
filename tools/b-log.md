@@ -94,6 +94,9 @@
 - 18/12 (9h): encerramento do contrato → faturamento final em até 3 dias úteis (urbana) e 5 (rural), contados da hipótese do art. 140; leitura final ou, com concordância, autoleitura ou média dos 12 últimos ciclos (REN Aneel 1.000/2021, art. 141, I e II; cópia compilada da Cemig, sem nota de alteração)
 - 18/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (usina solar é ativo de longo prazo; geração previsível e retorno mensurável, sem números)
 
+- 19/12 (9h): religação de urgência é opcional para a distribuidora; se implantada, até 4 h (urbana) e 8 h (rural); normal até 24 h e 48 h (REN Aneel 1.000/2021, arts. 362, II a V, e 363; cópia compilada da Cemig)
+- 19/12 (19h05, sem post no feed): pagamento pelo código Pix antes da execução da suspensão torna o corte indevido (REN Aneel 1.000/2021, art. 361, I-A, incluído pela REN 1.057/2023; cópia da Cemig)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -153,3 +156,4 @@
 - 16/12: se eu pedir inspeção do medidor, o custo é sempre meu (REN Aneel 1.000/2021, art. 254, I: consumidor paga só se solicitou, medidor funcionando adequadamente e sem inadequação da distribuidora; IV: distribuidora paga nos demais casos; cópia da Cemig)
 - 17/12: a distribuidora pode me obrigar a receber a conta só por e-mail (REN Aneel 1.000/2021, art. 333, I e II, §§ 1º e 2º: padrão impresso no endereço; digital só com concordância prévia, por termo de adesão; opção alterável a qualquer tempo; cópia da Cemig)
 - 18/12: o contrato de luz da minha casa vence e precisa ser renovado (REN Aneel 1.000/2021, art. 133, I: prazo indeterminado para o contrato de adesão do grupo B; art. 126: contrato enviado até a primeira fatura; cópia da Cemig)
+- 19/12: religar a luz depois do corte sempre tem custo (REN Aneel 1.000/2021, art. 365, § 3º: não se cobra religação em suspensão indevida; § 1º, II: religação normal fora do prazo não é cobrada; cópia da Cemig)
