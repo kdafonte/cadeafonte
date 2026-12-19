@@ -97,6 +97,9 @@
 - 19/12 (9h): religação de urgência é opcional para a distribuidora; se implantada, até 4 h (urbana) e 8 h (rural); normal até 24 h e 48 h (REN Aneel 1.000/2021, arts. 362, II a V, e 363; cópia compilada da Cemig)
 - 19/12 (19h05, sem post no feed): pagamento pelo código Pix antes da execução da suspensão torna o corte indevido (REN Aneel 1.000/2021, art. 361, I-A, incluído pela REN 1.057/2023; cópia da Cemig)
 
+- 20/12 (9h): vistoria eletrônica das instalações de entrada é gratuita e opcional; consumidor pode voltar à presencial a qualquer tempo; prazos do art. 91 suspensos enquanto houver pendência de informações (REN Aneel 1.000/2021, art. 95; cópia compilada da Cemig)
+- 20/12 (19h05, sem post no feed): vistoria reprovada → consumidor corrige e formaliza nova solicitação (§ 1º); grupo B: sem novo pedido em até 120 dias do relatório, ou nova reprovação pelo mesmo motivo, orçamento de conexão pode ser cancelado a critério da distribuidora (REN Aneel 1.000/2021, art. 94, §§ 1º e 3º, incluído pela REN 1.059/2023; cópia da Cemig)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -157,3 +160,4 @@
 - 17/12: a distribuidora pode me obrigar a receber a conta só por e-mail (REN Aneel 1.000/2021, art. 333, I e II, §§ 1º e 2º: padrão impresso no endereço; digital só com concordância prévia, por termo de adesão; opção alterável a qualquer tempo; cópia da Cemig)
 - 18/12: o contrato de luz da minha casa vence e precisa ser renovado (REN Aneel 1.000/2021, art. 133, I: prazo indeterminado para o contrato de adesão do grupo B; art. 126: contrato enviado até a primeira fatura; cópia da Cemig)
 - 19/12: religar a luz depois do corte sempre tem custo (REN Aneel 1.000/2021, art. 365, § 3º: não se cobra religação em suspensão indevida; § 1º, II: religação normal fora do prazo não é cobrada; cópia da Cemig)
+- 20/12: se a vistoria reprovar, a distribuidora não precisa dizer o motivo (REN Aneel 1.000/2021, art. 94, caput: relatório de vistoria com motivos e providências corretivas em até 3 dias úteis após a conclusão do procedimento; cópia da Cemig)
