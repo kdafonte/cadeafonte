@@ -100,6 +100,9 @@
 - 20/12 (9h): vistoria eletrônica das instalações de entrada é gratuita e opcional; consumidor pode voltar à presencial a qualquer tempo; prazos do art. 91 suspensos enquanto houver pendência de informações (REN Aneel 1.000/2021, art. 95; cópia compilada da Cemig)
 - 20/12 (19h05, sem post no feed): vistoria reprovada → consumidor corrige e formaliza nova solicitação (§ 1º); grupo B: sem novo pedido em até 120 dias do relatório, ou nova reprovação pelo mesmo motivo, orçamento de conexão pode ser cancelado a critério da distribuidora (REN Aneel 1.000/2021, art. 94, §§ 1º e 3º, incluído pela REN 1.059/2023; cópia da Cemig)
 
+- 21/12 (9h): instalação gratuita do padrão de entrada, ramal de conexão e instalações internas para escolas e postos de saúde públicos em área rural e domicílios rurais de baixa renda do CadÚnico com ligação mono ou bifásica (REN Aneel 1.000/2021, art. 49, I e II, com fundamento no Decreto 7.520/2011; § 4º: até 10 dias úteis sem obra, não citado; cópia da Cemig)
+- 21/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (Zero Grid limita a geração ao consumo instantâneo; dimensionar acima do necessário é investimento parado, sem números)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -161,3 +164,4 @@
 - 18/12: o contrato de luz da minha casa vence e precisa ser renovado (REN Aneel 1.000/2021, art. 133, I: prazo indeterminado para o contrato de adesão do grupo B; art. 126: contrato enviado até a primeira fatura; cópia da Cemig)
 - 19/12: religar a luz depois do corte sempre tem custo (REN Aneel 1.000/2021, art. 365, § 3º: não se cobra religação em suspensão indevida; § 1º, II: religação normal fora do prazo não é cobrada; cópia da Cemig)
 - 20/12: se a vistoria reprovar, a distribuidora não precisa dizer o motivo (REN Aneel 1.000/2021, art. 94, caput: relatório de vistoria com motivos e providências corretivas em até 3 dias úteis após a conclusão do procedimento; cópia da Cemig)
+- 21/12: quem vai para o mercado livre pode voltar para a distribuidora quando quiser (Lei 9.074/1995, art. 15, § 8º, incluído pela Lei 10.848/2004: retorno à tarifa regulada com aviso de no mínimo 5 anos; § 9º: prazo reduzível a critério da concessionária; § 16, Lei 15.269/2025: reduzível pelo poder concedente, conforme regulamento; Planalto)
