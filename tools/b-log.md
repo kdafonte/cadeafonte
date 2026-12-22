@@ -106,6 +106,9 @@
 - 22/12 (9h): distribuidora deve cadastrar de imediato pessoa usuária de equipamentos de autonomia limitada, vitais à preservação da vida e dependentes de energia, mediante comprovação médica; e informar sobre a importância desse cadastro (REN Aneel 1.000/2021, art. 6º, § 1º, incluído pela REN 1.042/2022, e art. 7º, V; cópia da Cemig)
 - 22/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (bandeira sinaliza o custo de gerar energia; cada kWh gerado na própria operação é um kWh a menos sujeito a ela, sem números)
 
+- 23/12 (9h): obras de conexão: até 60 dias em rede aérea < 2,3 kV; até 120 dias em rede aérea de 2,3 kV a < 69 kV, até 1 km; até 365 dias nas demais obras < 69 kV; contagem a partir da aprovação do orçamento ou da devolução dos contratos e pagamento (REN Aneel 1.000/2021, art. 88, I a III e § 2º; cópia compilada da Cemig, sem nota de alteração)
+- 23/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (coberturas de galpões, shoppings e indústrias como área subutilizada; olhar para cima antes do próximo reajuste, sem números)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -169,3 +172,4 @@
 - 20/12: se a vistoria reprovar, a distribuidora não precisa dizer o motivo (REN Aneel 1.000/2021, art. 94, caput: relatório de vistoria com motivos e providências corretivas em até 3 dias úteis após a conclusão do procedimento; cópia da Cemig)
 - 21/12: quem vai para o mercado livre pode voltar para a distribuidora quando quiser (Lei 9.074/1995, art. 15, § 8º, incluído pela Lei 10.848/2004: retorno à tarifa regulada com aviso de no mínimo 5 anos; § 9º: prazo reduzível a critério da concessionária; § 16, Lei 15.269/2025: reduzível pelo poder concedente, conforme regulamento; Planalto)
 - 22/12: atualizar o cadastro na distribuidora demora semanas (REN Aneel 1.000/2021, art. 6º, caput: alteração do cadastro em até 5 dias úteis da solicitação; cópia da Cemig)
+- 23/12: ligação nova é sempre paga pelo consumidor (REN Aneel 1.000/2021, art. 104, I a IV, com base na Lei 10.438/2002: conexão gratuita se grupo B < 2,3 kV, carga instalada ≤ 50 kW, sem outra UC com fornecimento na propriedade e obras nos limites do inciso IV; cópia da Cemig)
