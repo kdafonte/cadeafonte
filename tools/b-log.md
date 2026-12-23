@@ -109,6 +109,9 @@
 - 23/12 (9h): obras de conexão: até 60 dias em rede aérea < 2,3 kV; até 120 dias em rede aérea de 2,3 kV a < 69 kV, até 1 km; até 365 dias nas demais obras < 69 kV; contagem a partir da aprovação do orçamento ou da devolução dos contratos e pagamento (REN Aneel 1.000/2021, art. 88, I a III e § 2º; cópia compilada da Cemig, sem nota de alteração)
 - 23/12 (19h05): post do feed estava às 11h50 (não 19h); story feito sobre ele (coberturas de galpões, shoppings e indústrias como área subutilizada; olhar para cima antes do próximo reajuste, sem números)
 
+- 24/12 (9h): diferença a pagar por defeito na medição é parcelada em número de parcelas igual ao dobro do período apurado, ou menos a pedido do consumidor (REN Aneel 1.000/2021, art. 257, § 3º; cópia compilada da Cemig, sem nota de alteração)
+- 24/12 (19h05, sem post no feed): pedido de classificação analisado e informado em até 5 dias úteis, 10 com visita técnica; classificação no ciclo de faturamento seguinte (REN Aneel 1.000/2021, art. 203, caput e § 2º; mesma cópia)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -173,3 +176,5 @@
 - 21/12: quem vai para o mercado livre pode voltar para a distribuidora quando quiser (Lei 9.074/1995, art. 15, § 8º, incluído pela Lei 10.848/2004: retorno à tarifa regulada com aviso de no mínimo 5 anos; § 9º: prazo reduzível a critério da concessionária; § 16, Lei 15.269/2025: reduzível pelo poder concedente, conforme regulamento; Planalto)
 - 22/12: atualizar o cadastro na distribuidora demora semanas (REN Aneel 1.000/2021, art. 6º, caput: alteração do cadastro em até 5 dias úteis da solicitação; cópia da Cemig)
 - 23/12: ligação nova é sempre paga pelo consumidor (REN Aneel 1.000/2021, art. 104, I a IV, com base na Lei 10.438/2002: conexão gratuita se grupo B < 2,3 kV, carga instalada ≤ 50 kW, sem outra UC com fornecimento na propriedade e obras nos limites do inciso IV; cópia da Cemig)
+
+- 24/12: se a inspeção da distribuidora aprovou o medidor, não dá para contestar (REN Aneel 1.000/2021, art. 253: 15 dias do recebimento do relatório para pedir à distribuidora a verificação do medidor junto ao Inmetro ou órgão metrológico delegado; cópia da Cemig)
