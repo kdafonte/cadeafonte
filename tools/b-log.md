@@ -112,6 +112,9 @@
 - 24/12 (9h): diferença a pagar por defeito na medição é parcelada em número de parcelas igual ao dobro do período apurado, ou menos a pedido do consumidor (REN Aneel 1.000/2021, art. 257, § 3º; cópia compilada da Cemig, sem nota de alteração)
 - 24/12 (19h05, sem post no feed): pedido de classificação analisado e informado em até 5 dias úteis, 10 com visita técnica; classificação no ciclo de faturamento seguinte (REN Aneel 1.000/2021, art. 203, caput e § 2º; mesma cópia)
 
+- 25/12 (9h): declaração anual de quitação de débitos para quem quitou o ano, enviada com a fatura que vence em maio do ano seguinte; substitui as quitações mensais do ano (Lei 12.007/2009, arts. 2º a 4º; PDF da lei no site do MME)
+- 25/12 (19h05, sem post no feed): em unidade residencial de pessoa física, a distribuidora mantém o relacionamento com cônjuge ou companheiro cadastrado; cadastro a qualquer tempo; pagamento só exigível do titular (REN Aneel 1.000/2021, art. 9º, § 1º, I, §§ 3º e 4º; cópia compilada da Cemig)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -178,3 +181,4 @@
 - 23/12: ligação nova é sempre paga pelo consumidor (REN Aneel 1.000/2021, art. 104, I a IV, com base na Lei 10.438/2002: conexão gratuita se grupo B < 2,3 kV, carga instalada ≤ 50 kW, sem outra UC com fornecimento na propriedade e obras nos limites do inciso IV; cópia da Cemig)
 
 - 24/12: se a inspeção da distribuidora aprovou o medidor, não dá para contestar (REN Aneel 1.000/2021, art. 253: 15 dias do recebimento do relatório para pedir à distribuidora a verificação do medidor junto ao Inmetro ou órgão metrológico delegado; cópia da Cemig)
+- 25/12: só o titular da conta pode reclamar na distribuidora (REN Aneel 1.000/2021, art. 9º, § 2º: distribuidora obrigada a registrar a reclamação mesmo que o contato não seja do titular; cópia compilada da Cemig)
