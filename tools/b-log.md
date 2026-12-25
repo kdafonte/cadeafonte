@@ -115,6 +115,9 @@
 - 25/12 (9h): declaração anual de quitação de débitos para quem quitou o ano, enviada com a fatura que vence em maio do ano seguinte; substitui as quitações mensais do ano (Lei 12.007/2009, arts. 2º a 4º; PDF da lei no site do MME)
 - 25/12 (19h05, sem post no feed): em unidade residencial de pessoa física, a distribuidora mantém o relacionamento com cônjuge ou companheiro cadastrado; cadastro a qualquer tempo; pagamento só exigível do titular (REN Aneel 1.000/2021, art. 9º, § 1º, I, §§ 3º e 4º; cópia compilada da Cemig)
 
+- 26/12 (9h): verificação local de equipamento danificado: distribuidora agenda data e período (matutino ou vespertino) com pelo menos 3 dias úteis de antecedência (ou menos por opção do consumidor); não pode reagendar se faltar; não pode cobrar (REN Aneel 1.000/2021, art. 614, caput, §§ 3º e 6º; cópia compilada da Cemig, sem nota de alteração)
+- 26/12 (19h05, sem post no feed): distribuidora responde pelos danos elétricos independentemente de dolo ou culpa; pode se eximir se o pedido de ressarcimento chegar após 5 anos do dano (REN Aneel 1.000/2021, arts. 620 e 621, X; mesma cópia)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -182,3 +185,4 @@
 
 - 24/12: se a inspeção da distribuidora aprovou o medidor, não dá para contestar (REN Aneel 1.000/2021, art. 253: 15 dias do recebimento do relatório para pedir à distribuidora a verificação do medidor junto ao Inmetro ou órgão metrológico delegado; cópia da Cemig)
 - 25/12: só o titular da conta pode reclamar na distribuidora (REN Aneel 1.000/2021, art. 9º, § 2º: distribuidora obrigada a registrar a reclamação mesmo que o contato não seja do titular; cópia compilada da Cemig)
+- 26/12: aparelho queimado antigo recebe ressarcimento menor (REN Aneel 1.000/2021, art. 618, § 1º, VI: no pagamento em moeda corrente, vedada a redução do valor em função da idade do equipamento; cópia compilada da Cemig)
