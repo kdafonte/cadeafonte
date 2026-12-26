@@ -118,6 +118,9 @@
 - 26/12 (9h): verificação local de equipamento danificado: distribuidora agenda data e período (matutino ou vespertino) com pelo menos 3 dias úteis de antecedência (ou menos por opção do consumidor); não pode reagendar se faltar; não pode cobrar (REN Aneel 1.000/2021, art. 614, caput, §§ 3º e 6º; cópia compilada da Cemig, sem nota de alteração)
 - 26/12 (19h05, sem post no feed): distribuidora responde pelos danos elétricos independentemente de dolo ou culpa; pode se eximir se o pedido de ressarcimento chegar após 5 anos do dano (REN Aneel 1.000/2021, arts. 620 e 621, X; mesma cópia)
 
+- 27/12 (9h): pré-pagamento de energia: distribuidora pode implantar, por município, só para o grupo B (exclusões no § 1º); onde houver, deve atender sem custo quem pedir e cumprir requisitos, salvo adequação do padrão de entrada (REN Aneel 1.000/2021, arts. 561 e 564; cópia da Cemig, ren20211000.pdf)
+- 27/12 (19h05, sem post no feed): no pré-pagamento, crédito de emergência de no mínimo 20 kWh, acionado no medidor, a qualquer dia e horário; alarme visual e sonoro antes do fim dos créditos (REN Aneel 1.000/2021, arts. 579 e 581, §§ 1º e 2º; mesma cópia)
+
 ## 13h — Mito ou verdade?
 - 16/10: painel não gera em dia nublado
 - 17/10: solar sempre precisa de bateria
@@ -186,3 +189,4 @@
 - 24/12: se a inspeção da distribuidora aprovou o medidor, não dá para contestar (REN Aneel 1.000/2021, art. 253: 15 dias do recebimento do relatório para pedir à distribuidora a verificação do medidor junto ao Inmetro ou órgão metrológico delegado; cópia da Cemig)
 - 25/12: só o titular da conta pode reclamar na distribuidora (REN Aneel 1.000/2021, art. 9º, § 2º: distribuidora obrigada a registrar a reclamação mesmo que o contato não seja do titular; cópia compilada da Cemig)
 - 26/12: aparelho queimado antigo recebe ressarcimento menor (REN Aneel 1.000/2021, art. 618, § 1º, VI: no pagamento em moeda corrente, vedada a redução do valor em função da idade do equipamento; cópia compilada da Cemig)
+- 27/12: se a distribuidora tem pré-pago, pode obrigar o consumidor a aderir (REN Aneel 1.000/2021, art. 563: adesão opcional, com solicitação expressa; art. 565: retorno ao convencional a qualquer tempo, sem custo, em até 30 dias; cópia da Cemig)
